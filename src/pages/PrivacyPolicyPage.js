@@ -112,10 +112,6 @@ const PrivacyPolicyPage = () => {
                 <strong className="text-white">Google Fonts</strong> (Google LLC) serves the
                 fonts used on the site and receives your IP address when they load.
               </>,
-              <>
-                <strong className="text-white">Mapbox</strong> serves a mapping script
-                loaded by the site and receives your IP address when it loads.
-              </>,
             ]}
           />
           <p>
