@@ -15,6 +15,7 @@ const ResourcesPage = lazy(() => import("./pages/ResourcesPage"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const CareersPage = lazy(() => import("./pages/CareersPage"));
 const ContactPage = lazy(() => import("./pages/ContactPage"));
+const PrivacyPolicyPage = lazy(() => import("./pages/PrivacyPolicyPage"));
 
 // Wrapper component to access location for Footer
 const AppContent = ({ isLoading, handleLoadingComplete }) => {
@@ -54,6 +55,7 @@ const AppContent = ({ isLoading, handleLoadingComplete }) => {
                   <Route path="/about" element={<AboutPage />} />
                   <Route path="/careers" element={<CareersPage />} />
                   <Route path="/contact" element={<ContactPage />} />
+                  <Route path="/privacy" element={<PrivacyPolicyPage />} />
                 </Routes>
               </Suspense>
             </main>

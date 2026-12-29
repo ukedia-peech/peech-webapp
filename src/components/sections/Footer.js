@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { getPublicAssetPath } from "../../utils/utils";
 import emailjs from '@emailjs/browser';
 
@@ -348,24 +349,24 @@ const Footer = ({ hideContactForm = false }) => {
 
             {/* Legal Links */}
             <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-gray-500">
-              <a
-                href="#privacy"
+              <Link
+                to="/privacy"
                 className="hover:text-primary-500 transition-colors"
               >
                 Privacy Policy
-              </a>
+              </Link>
               <a
                 href="#terms"
                 className="hover:text-primary-500 transition-colors"
               >
                 Terms of Service
               </a>
-              <a
-                href="#cookies"
+              <Link
+                to="/privacy"
                 className="hover:text-primary-500 transition-colors"
               >
                 Cookie Policy
-              </a>
+              </Link>
             </div>
           </div>
         </motion.div>
