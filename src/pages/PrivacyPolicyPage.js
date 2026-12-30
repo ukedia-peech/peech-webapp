@@ -1,5 +1,6 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { motion } from "framer-motion";
+import { useLocation } from "react-router-dom";
 
 // Update this date whenever the policy changes.
 const EFFECTIVE_DATE = "December 30, 2026";
@@ -30,6 +31,19 @@ const MailLink = () => (
 );
 
 const PrivacyPolicyPage = () => {
+  const { hash, key } = useLocation();
+
+  // `key` changes on every link click, so the footer links also work when the
+  // visitor is already on this page.
+  useEffect(() => {
+    const target = hash && document.getElementById(hash.slice(1));
+    if (target) {
+      target.scrollIntoView({ behavior: "instant", block: "start" });
+    } else {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }, [hash, key]);
+
   return (
     <motion.div
       initial={{ opacity: 0 }}
@@ -67,7 +81,7 @@ const PrivacyPolicyPage = () => {
             request. We do not use analytics tools, advertising trackers or
             tracking cookies on this site.
           </p>
-          <p>
+          <p id="cookies" className="scroll-mt-28">
             <strong className="text-white">Cookies and local storage.</strong>{" "}
             peech.tech does not set cookies. The form service we use may store
             a small timestamp in your browser's local storage to prevent

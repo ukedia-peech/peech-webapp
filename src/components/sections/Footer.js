@@ -355,14 +355,8 @@ const Footer = ({ hideContactForm = false }) => {
               >
                 Privacy Policy
               </Link>
-              <a
-                href="#terms"
-                className="hover:text-primary-500 transition-colors"
-              >
-                Terms of Service
-              </a>
               <Link
-                to="/privacy"
+                to="/privacy#cookies"
                 className="hover:text-primary-500 transition-colors"
               >
                 Cookie Policy
